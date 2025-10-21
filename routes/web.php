@@ -30,3 +30,5 @@ Route::get('/about', function () {
 Route::get('/home', function () {
     return "Ini halaman Home!";
 })->name('home.page');
+
+
